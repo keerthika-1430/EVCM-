@@ -1,0 +1,8 @@
+body { background: #f8f9fa; }
+.card-title { font-weight: 600; }
+#slots-list .slot { padding: 10px; border-radius: 8px; border: 1px solid #e5e7eb; background: #fff; }
+.slot-free { background: #e9f7ec; }
+.slot-occupied { background: #fff4e6; }
+
+
+
